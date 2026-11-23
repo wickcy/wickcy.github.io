@@ -40,7 +40,7 @@ const {
     <>
       <div class="photo-wall">
         {photos.map((photo, index) => (
-          <figure class="photo-card" style={`--photo-ratio: ${photo.width && photo.height ? `${photo.width} / ${photo.height}` : '3 / 2'}`}>
+          <figure id={`photo-${photo.id}`} class="photo-card" style={`--photo-ratio: ${photo.width && photo.height ? `${photo.width} / ${photo.height}` : '3 / 2'}`}>
             <a
               href={photo.src}
               data-gallery-photo
@@ -96,6 +96,7 @@ const {
   .photo-wall { column-count: 3; column-gap: 0; }
   .photo-card { position: relative; width: 100%; min-width: 0; margin: 0; break-inside: avoid; aspect-ratio: var(--photo-ratio); content-visibility: auto; contain-intrinsic-size: auto none; }
   .photo-card a { display: block; position: relative; }
+  .photo-card:target { scroll-margin-top: 6rem; }
   .photo-frame { position: relative; display: block; overflow: hidden; background: var(--light); aspect-ratio: var(--photo-ratio); }
   .photo-frame img { width: 100%; height: 100%; object-fit: contain; transition: transform .5s ease; }
   .photo-card a:hover img { transform: scale(1.025); }

@@ -1,0 +1,33 @@
+[
+  {
+    "id": "baicao-garden",
+    "name": "百草园的门额",
+    "visitStatus": "visited",
+    "photoId": "baicao-garden-gate",
+    "focusY": 66,
+    "description": "灰瓦压着弧形的门头，上面长满了草。门额上的三个字从右往左读，垂下来的绿藤刚好挨着中间那个“草”字。"
+  },
+  {
+    "id": "sanwei-study",
+    "name": "三味书屋的“早”字",
+    "visitStatus": "visited",
+    "photoId": "early-character",
+    "focusY": 79,
+    "description": "镜头从匾额下的书桌移到这里，整张照片只剩下一块桌面。木纹横着走，“早”字的最后一竖直直地穿过木纹。"
+  },
+  {
+    "id": "shen-garden",
+    "name": "沈园花树下的黑猫",
+    "visitStatus": "visited",
+    "photoId": "cat-by-blossoms",
+    "description": "沈园除了匾额和灯笼，还有这一张。小桥在后面，粉花从一旁伸过来，黑猫就坐在两者之间的那段小路上。"
+  },
+  {
+    "id": "shusheng-guli",
+    "name": "书圣故里的蕺坊",
+    "visitStatus": "visited",
+    "photoId": "archway-and-leaves",
+    "focusY": 100,
+    "description": "蕺坊的横梁是暗红色，两旁的白墙被太阳照得很亮。把镜头往上抬，牌匾、细细的树枝和蓝天恰好落在一起。"
+  }
+]

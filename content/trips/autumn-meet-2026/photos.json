@@ -1,0 +1,300 @@
+[
+  {
+    "id": "fried-fish",
+    "src": "/images/trips/autumn-meet-2026/photos/fried-fish.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/fried-fish.webp",
+    "alt": "白盘中堆叠着金黄色的鱼块，盘底是酱汁",
+    "cityId": "shaoxing",
+    "width": 4080,
+    "height": 3072
+  },
+  {
+    "id": "luxun-cup",
+    "src": "/images/trips/autumn-meet-2026/photos/luxun-cup.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/luxun-cup.webp",
+    "alt": "印着「鲁迅故里」的纸杯，杯沿插着鲁迅形象的卡片和一支小瓶",
+    "caption": "鲁迅故里的街头，纸杯上也坐着一个小鲁迅。",
+    "cityId": "shaoxing",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "morning-blossoms",
+    "src": "/images/trips/autumn-meet-2026/photos/morning-blossoms.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/morning-blossoms.webp",
+    "alt": "绿叶和灰瓦下，白墙上写着红色的「朝花夕拾」",
+    "cityId": "shaoxing",
+    "width": 4080,
+    "height": 3072
+  },
+  {
+    "id": "red-tag",
+    "src": "/images/trips/autumn-meet-2026/photos/red-tag.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/red-tag.webp",
+    "alt": "阳光下，一块红色吊牌系在粗树枝上",
+    "cityId": "shaoxing",
+    "width": 3072,
+    "height": 4080
+  },
+  {
+    "id": "courtyard-hall",
+    "src": "/images/trips/autumn-meet-2026/photos/courtyard-hall.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/courtyard-hall.webp",
+    "alt": "蓝天下的灰瓦厅堂，木廊边挂着红灯笼",
+    "cityId": "shaoxing",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "eaves-and-couplets",
+    "src": "/images/trips/autumn-meet-2026/photos/eaves-and-couplets.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/eaves-and-couplets.webp",
+    "alt": "翘起的瓦檐下挂着灯笼，廊柱上题着楹联",
+    "cityId": "shaoxing",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "lattice-in-sunlight",
+    "src": "/images/trips/autumn-meet-2026/photos/lattice-in-sunlight.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/lattice-in-sunlight.webp",
+    "alt": "阳光落在楼上的木格窗，瓦檐的影子投在墙面上",
+    "cityId": "shaoxing",
+    "width": 3072,
+    "height": 4080
+  },
+  {
+    "id": "bamboo-shadows",
+    "src": "/images/trips/autumn-meet-2026/photos/bamboo-shadows.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/bamboo-shadows.webp",
+    "alt": "竹叶垂在白墙前，树影落在灰瓦檐下",
+    "cityId": "shaoxing",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "baicao-garden-gate",
+    "src": "/images/trips/autumn-meet-2026/photos/baicao-garden-gate.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/baicao-garden-gate.webp",
+    "alt": "绿叶从瓦间垂下，拱门上刻着「百草园」",
+    "cityId": "shaoxing",
+    "width": 4080,
+    "height": 3072
+  },
+  {
+    "id": "figure-at-window",
+    "src": "/images/trips/autumn-meet-2026/photos/figure-at-window.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/figure-at-window.webp",
+    "alt": "穿蓝色长衫的鲁迅人偶从木窗里探出身，抬手招呼路人",
+    "caption": "木窗里探出一个鲁迅人偶，正抬手打招呼。",
+    "cityId": "shaoxing",
+    "width": 3072,
+    "height": 4080
+  },
+  {
+    "id": "paper-umbrella",
+    "src": "/images/trips/autumn-meet-2026/photos/paper-umbrella.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/paper-umbrella.webp",
+    "alt": "白墙边的鲁迅人偶穿着蓝色长衫，手中举着一把黄纸伞",
+    "caption": "撑着黄纸伞的鲁迅人偶，站在白墙和蓝天之间。",
+    "cityId": "shaoxing",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "shaoxing-wall",
+    "src": "/images/trips/autumn-meet-2026/photos/shaoxing-wall.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/shaoxing-wall.webp",
+    "alt": "花藤垂在墙头，白墙上写着「绍兴」二字",
+    "cityId": "shaoxing",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "sanwei-study",
+    "src": "/images/trips/autumn-meet-2026/photos/sanwei-study.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/sanwei-study.webp",
+    "alt": "三味书屋的匾额下，木桌椅对着墙上的挂画",
+    "cityId": "shaoxing",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "early-character",
+    "src": "/images/trips/autumn-meet-2026/photos/early-character.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/early-character.webp",
+    "alt": "木桌表面刻着一个「早」字",
+    "cityId": "shaoxing",
+    "width": 3072,
+    "height": 4080
+  },
+  {
+    "id": "sanwei-plaque",
+    "src": "/images/trips/autumn-meet-2026/photos/sanwei-plaque.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/sanwei-plaque.webp",
+    "alt": "从侧面看三味书屋的匾额和下方的挂画",
+    "cityId": "shaoxing",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "shen-garden-stone-gate",
+    "src": "/images/trips/autumn-meet-2026/photos/shen-garden-stone-gate.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/shen-garden-stone-gate.webp",
+    "alt": "石门横梁上题着「沈氏园」，门后是苍翠的树木",
+    "cityId": "shaoxing",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "pavilion-calligraphy",
+    "src": "/images/trips/autumn-meet-2026/photos/pavilion-calligraphy.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/pavilion-calligraphy.webp",
+    "alt": "仰看瓦檐下斜挂的白底书法匾额",
+    "cityId": "shaoxing",
+    "width": 4080,
+    "height": 3072
+  },
+  {
+    "id": "inscribed-garden-rock",
+    "src": "/images/trips/autumn-meet-2026/photos/inscribed-garden-rock.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/inscribed-garden-rock.webp",
+    "alt": "阳光照在园石的孔洞和题字上",
+    "cityId": "shaoxing",
+    "width": 3072,
+    "height": 4080
+  },
+  {
+    "id": "shen-garden-lanterns",
+    "src": "/images/trips/autumn-meet-2026/photos/shen-garden-lanterns.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/shen-garden-lanterns.webp",
+    "alt": "树梢间透着阳光，「沈氏园」匾额两侧挂着红灯笼",
+    "cityId": "shaoxing",
+    "width": 4080,
+    "height": 3072
+  },
+  {
+    "id": "cat-by-blossoms",
+    "src": "/images/trips/autumn-meet-2026/photos/cat-by-blossoms.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/cat-by-blossoms.webp",
+    "alt": "一只黑猫坐在小桥前的步道上，身旁是一树粉花",
+    "cityId": "shaoxing",
+    "width": 4080,
+    "height": 3072
+  },
+  {
+    "id": "wishing-bells",
+    "src": "/images/trips/autumn-meet-2026/photos/wishing-bells.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/wishing-bells.webp",
+    "alt": "檐下垂着一排排铃铛、小竹编和红色心形挂饰",
+    "cityId": "shaoxing",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "canal-at-dusk",
+    "src": "/images/trips/autumn-meet-2026/photos/canal-at-dusk.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/canal-at-dusk.webp",
+    "alt": "傍晚的水巷，两岸白墙灰瓦，沿河的店铺亮起暖灯",
+    "caption": "天还没黑，沿河的店铺先亮了灯。",
+    "cityId": "shaoxing",
+    "featured": true,
+    "ticketSrc": "/images/trips/autumn-meet-2026/tickets/travel-ticket.webp",
+    "ticketWidth": 1170,
+    "ticketHeight": 1560,
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "lamplit-shops",
+    "src": "/images/trips/autumn-meet-2026/photos/lamplit-shops.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/lamplit-shops.webp",
+    "alt": "暮色中，靠水的店铺透出黄灯，灯影映在河面上",
+    "cityId": "shaoxing",
+    "width": 3072,
+    "height": 4080
+  },
+  {
+    "id": "moored-boats",
+    "src": "/images/trips/autumn-meet-2026/photos/moored-boats.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/moored-boats.webp",
+    "alt": "淡粉色的晚霞下，几条乌篷船停靠在水巷里",
+    "cityId": "shaoxing",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "fish-at-dinner",
+    "src": "/images/trips/autumn-meet-2026/photos/fish-at-dinner.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/fish-at-dinner.webp",
+    "alt": "铁盘中的鱼铺着辣椒和葱花，旁边的白盘里放着烤串",
+    "cityId": "shaoxing",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "stir-fried-lunch",
+    "src": "/images/trips/autumn-meet-2026/photos/stir-fried-lunch.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/stir-fried-lunch.webp",
+    "alt": "蓝花边的碗里盛着特殊次坞打面，肉片和洋葱铺在面上",
+    "caption": "特殊次坞打面，这一碗配了肉片和洋葱。",
+    "cityId": "shaoxing",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "noodle-soup",
+    "src": "/images/trips/autumn-meet-2026/photos/noodle-soup.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/noodle-soup.webp",
+    "alt": "蓝边大碗里是带汤的特殊次坞打面，汤面上有虾、青菜和蛋",
+    "caption": "特殊次坞打面的汤面，虾、青菜和蛋铺了满满一碗。",
+    "cityId": "shaoxing",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "flagstone-alley",
+    "src": "/images/trips/autumn-meet-2026/photos/flagstone-alley.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/flagstone-alley.webp",
+    "alt": "狭长的石板巷通向阳光下的店铺，布招牌悬在墙边",
+    "cityId": "shaoxing",
+    "width": 3072,
+    "height": 4080
+  },
+  {
+    "id": "archway-and-leaves",
+    "src": "/images/trips/autumn-meet-2026/photos/archway-and-leaves.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/archway-and-leaves.webp",
+    "alt": "红木牌坊横在白墙之间，枝头黄叶衬着蓝天",
+    "cityId": "shaoxing",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "sunlit-waterway",
+    "src": "/images/trips/autumn-meet-2026/photos/sunlit-waterway.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/sunlit-waterway.webp",
+    "alt": "晴天下的水巷，两岸石板路沿着民居通向远处的桥",
+    "cityId": "shaoxing",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "boat-and-stone-bridge",
+    "src": "/images/trips/autumn-meet-2026/photos/boat-and-stone-bridge.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/boat-and-stone-bridge.webp",
+    "alt": "一条小船行在老屋之间的河道上，远处横着一座石桥",
+    "cityId": "shaoxing",
+    "width": 4080,
+    "height": 3072
+  },
+  {
+    "id": "pagoda-over-rooftops",
+    "src": "/images/trips/autumn-meet-2026/photos/pagoda-over-rooftops.webp",
+    "thumbnail": "/images/trips/autumn-meet-2026/thumbnails/pagoda-over-rooftops.webp",
+    "alt": "隔着沿河屋顶和黄叶，远处山上露出一座塔",
+    "cityId": "shaoxing",
+    "width": 3072,
+    "height": 4080
+  }
+]

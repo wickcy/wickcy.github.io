@@ -14,6 +14,7 @@ const photoSchema = z.object({
 });
 const photoFiles = import.meta.glob('../../content/trips/*/photos.json', { eager:true, import:'default' });
 const planFiles = import.meta.glob('../../content/trips/*/plans.json', { eager:true, import:'default' });
+const recordFiles = import.meta.glob('../../content/trips/*/record.json', { eager:true, import:'default' });
 const recommendationFiles = import.meta.glob('../../content/trips/*/recommendations.json', { eager:true, import:'default' });
 export const cities = z.array(z.object({
   id:z.string().regex(/^[a-z0-9-]+$/), name:z.string(), countryCode:z.string().length(3),
@@ -56,18 +57,41 @@ export function tripPlan(tripId:string) {
   }).passthrough();
   const parsed=z.discriminatedUnion('type',[itinerarySchema,comparison]).safeParse(raw);
   if(!parsed.success)throw new Error(`${tripId} 的 plans.json 格式不正确：${parsed.error.message}`);
-  return parsed.data.type==='comparison'?raw:parsed.data;
+  return parsed.data.type==='comparison' ? raw as typeof parsed.data : parsed.data;
 }
 
-export function tripRecommendations(tripId:string) {
+const recordSchema = itinerarySchema.omit({ guide: true }).required({ recorded: true });
+export function tripRecord(tripId: string) {
+  const raw = recordFiles[`../../content/trips/${tripId}/record.json`];
+  if (!raw) return undefined;
+  const parsed = recordSchema.safeParse(raw);
+  if (!parsed.success) throw new Error(`${tripId} 的 record.json 格式不正确：${parsed.error.message}`);
+  return parsed.data;
+}
+
+export function tripRecommendations(tripId: string, photos = tripPhotos(tripId)) {
   const https = z.string().url().refine(value => value.startsWith('https://'), '来源链接须为 HTTPS');
-  const recommendations = z.array(z.object({
+  const place = z.object({
     id:z.string().min(1), name:z.string().min(1), description:z.string().min(1),
-    image:asset, alt:z.string().min(1), width:z.number().positive(), height:z.number().positive(),
     visitStatus:z.enum(['visited','suggestion']),
+  });
+  const referencePlace = place.extend({
+    image:asset, alt:z.string().min(1), width:z.number().positive(), height:z.number().positive(),
     sourceUrl:https, sourceLabel:z.string().min(1), checkedAt:z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
     imageSourceUrl:https, imageAuthor:z.string().min(1), imageLicense:z.string().min(1), imageLicenseUrl:https,
-  })).parse(recommendationFiles[`../../content/trips/${tripId}/recommendations.json`] ?? []);
+  });
+  const albumPlace = place.extend({
+    visitStatus: z.literal('visited'), photoId: z.string().min(1),
+    focusY: z.number().min(0).max(100).optional(),
+  });
+  const recommendations = z.array(z.union([albumPlace, referencePlace])).parse(
+    recommendationFiles[`../../content/trips/${tripId}/recommendations.json`] ?? [],
+  );
   if(new Set(recommendations.map(place=>place.id)).size!==recommendations.length) throw new Error(`${tripId} 景点推荐 ID 重复`);
-  return recommendations;
+  return recommendations.map(place => {
+    if (!('photoId' in place)) return place;
+    const photo = photos.find(photo => photo.id === place.photoId);
+    if (!photo) throw new Error(`${tripId} 的景点「${place.name}」引用了不存在的相册照片 ${place.photoId}`);
+    return { ...place, image: photo.thumbnail || photo.src, alt: photo.alt, width: photo.width, height: photo.height };
+  });
 }
