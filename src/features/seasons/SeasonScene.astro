@@ -1,0 +1,127 @@
+---
+const seasons = [
+  { id: 'spring', label: '春', title: '桃花牧场', description: '桃树下，两位旅人倚着栅栏，看草坡上的牛羊。', action: '和羊群打个招呼' },
+  { id: 'summer', label: '夏', title: '浅海沙滩', description: '两位旅人在浅海边踏浪，脚印沿着沙滩延伸。', action: '在水边嬉闹' },
+  { id: 'autumn', label: '秋', title: '金叶山径', description: '两位旅人走过山林中的木桥，金黄的叶子飘下。', action: '伸手接住落叶' },
+  { id: 'winter', label: '冬', title: '雪岭极光', description: '两位旅人并肩坐在雪坡上，望着松林和雪岭上方的极光。', action: '一起仰望星空' },
+];
+---
+<figure class="season-scene" data-season-scene aria-label="四季旅行小景">
+  <button type="button" class="scene-window" data-stage disabled aria-label="四季旅行小景">
+    <span class="scene-message" data-message></span>
+  </button>
+  <figcaption class="scene-footer" data-controls hidden>
+    <span class="scene-title" data-title></span>
+    <div class="season-choices" role="group" aria-label="选择小景季节">
+      <button type="button" data-choice="auto" aria-pressed="true">随季节</button>
+      {seasons.map(season => (
+        <button type="button" data-choice={season.id} data-title={season.title}
+          data-src={`/images/seasons/${season.id}.png`} data-description={season.description}
+          data-action={season.action} aria-label={season.label + ' · ' + season.title}
+          aria-pressed="false">{season.label}</button>
+      ))}
+    </div>
+    <button type="button" class="motion-toggle" data-motion aria-label="暂停小景动画" title="暂停小景动画">
+      <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
+        <path class="pause-icon" d="M3 2h2v8H3zm4 0h2v8H7z"/>
+        <path class="play-icon" d="M3 1.5v9l7-4.5z"/>
+      </svg>
+    </button>
+  </figcaption>
+  <span class="scene-announcement" data-status aria-live="polite" aria-atomic="true"></span>
+  <noscript>
+    <style is:inline>.season-scene .scene-window { display: none }</style>
+    <div class="scene-poster" role="img" aria-label={seasons[0].description}></div>
+  </noscript>
+</figure>
+
+<script src="./season-scene.ts"></script>
+
+<style>
+  .season-scene {
+    width: min(100%, 384px);
+    min-width: 0;
+    margin: 0;
+    justify-self: center;
+    align-self: center;
+  }
+  .scene-window, .scene-poster {
+    display: block;
+    width: 100%;
+    aspect-ratio: 12 / 5;
+    position: relative;
+    overflow: hidden;
+  }
+  .scene-window {
+    padding: 0;
+    border: 0;
+    border-radius: 3px;
+    background: transparent;
+    touch-action: manipulation;
+  }
+  .scene-window:disabled { cursor: default }
+  .scene-poster {
+    image-rendering: pixelated;
+    background: url('/images/seasons/spring.png') 0 0 / 600% 200% no-repeat;
+  }
+  /* Each row holds six full frames. The second row plays once on activation. */
+  .scene-window :global(.scene-strip) {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 600%;
+    max-width: none;
+    height: 200%;
+    image-rendering: pixelated;
+    pointer-events: none;
+    animation: travel-frames var(--idle-period, 3s) steps(6, jump-none) infinite paused;
+  }
+  .season-scene[data-playing] :global(.scene-strip) { animation-play-state: running }
+  .scene-window[data-action] :global(.scene-strip) {
+    top: -100%;
+    animation: travel-action 1.05s steps(6, jump-none) 1 both paused;
+  }
+  .season-scene[data-playing] .scene-window[data-action] :global(.scene-strip) { animation-play-state: running }
+  .season-scene[data-still] :global(.scene-strip) { animation: none }
+  .season-scene[data-still] .scene-window[data-action] :global(.scene-strip) {
+    animation: none;
+    transform: translateX(-50%);
+  }
+  @keyframes travel-frames { to { transform: translateX(-83.333333%) } }
+  @keyframes travel-action { to { transform: translateX(-83.333333%) } }
+  .scene-message, .scene-footer { font-size: 12px; color: var(--muted) }
+  .scene-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 32px;
+  }
+  .scene-title { font: 500 13px/1.5 var(--serif); color: var(--green); letter-spacing: 1px }
+  .season-choices { display: flex; align-items: center }
+  .scene-footer button {
+    display: inline-grid;
+    place-items: center;
+    min-width: 26px;
+    min-height: 28px;
+    padding: 2px 5px;
+    font-size: 12px;
+    line-height: 1;
+    border: none;
+    border-radius: 2px;
+    background: transparent;
+  }
+  .scene-footer button:hover, .scene-footer button:focus-visible { color: var(--green); background: var(--light) }
+  .season-choices button[aria-pressed="true"] { color: var(--green); font-weight: 700; background: var(--light) }
+  .season-choices button[data-current] { text-decoration: underline; text-decoration-color: var(--orange); text-underline-offset: 4px }
+  .motion-toggle .play-icon, .motion-toggle[data-paused] .pause-icon { display: none }
+  .motion-toggle[data-paused] .play-icon { display: block }
+  .scene-announcement { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; white-space: nowrap }
+  @media (pointer: coarse) {
+    .scene-footer button { min-width: 32px; min-height: 36px }
+    .scene-footer { gap: 5px }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .motion-toggle { display: none !important }
+  }
+</style>
